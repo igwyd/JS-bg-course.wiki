@@ -39,5 +39,6 @@
 ![image](https://github.com/igwyd/JS-bg-course/assets/67538082/e21dd8ce-e838-4a63-8bd1-f4f640e30428)
 
 ### Ссылочный тип
-Он один и называется объект \
+Он один и называется объект: \
 **object** (объект)
+![image](https://github.com/igwyd/JS-bg-course/assets/67538082/ed591a2c-f32e-4054-91a2-411e16b1bdf9)
